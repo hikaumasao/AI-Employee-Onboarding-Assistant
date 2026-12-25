@@ -1,0 +1,30 @@
+
+{
+    "first_week_schedule": [
+        {
+            "day": "Monday",
+            "activity": "Welcome session and company introduction",
+            "time": "9:00 AM - 11:00 AM"
+        },
+        {
+            "day": "Tuesday",
+            "activity": "Document verification and HR orientation",
+            "time": "10:00 AM - 12:00 PM"
+        },
+        {
+            "day": "Wednesday",
+            "activity": "Meet the team and department introduction",
+            "time": "10:00 AM - 1:00 PM"
+        },
+        {
+            "day": "Thursday",
+            "activity": "Technical tools and software training",
+            "time": "9:00 AM - 12:00 PM"
+        },
+        {
+            "day": "Friday",
+            "activity": "Project overview and weekly review",
+            "time": "2:00 PM - 4:00 PM"
+        }
+    ]
+}

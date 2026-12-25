@@ -1,0 +1,76 @@
+{
+    "EMP001": [
+        {
+            "id": 1,
+            "task": "Submit identity proof",
+            "completed": true
+        },
+        {
+            "id": 2,
+            "task": "Submit educational certificates",
+            "completed": true
+        },
+        {
+            "id": 3,
+            "task": "Submit bank details",
+            "completed": false
+        },
+        {
+            "id": 4,
+            "task": "Complete company orientation",
+            "completed": false
+        },
+        {
+            "id": 5,
+            "task": "Complete workplace policy training",
+            "completed": false
+        },
+        {
+            "id": 6,
+            "task": "Meet the team",
+            "completed": false
+        },
+        {
+            "id": 7,
+            "task": "Set up company email",
+            "completed": false
+        }
+    ],
+    "EMP002": [
+        {
+            "id": 1,
+            "task": "Submit identity proof",
+            "completed": true
+        },
+        {
+            "id": 2,
+            "task": "Submit educational certificates",
+            "completed": false
+        },
+        {
+            "id": 3,
+            "task": "Submit bank details",
+            "completed": false
+        },
+        {
+            "id": 4,
+            "task": "Complete company orientation",
+            "completed": false
+        },
+        {
+            "id": 5,
+            "task": "Complete workplace policy training",
+            "completed": false
+        },
+        {
+            "id": 6,
+            "task": "Meet the team",
+            "completed": false
+        },
+        {
+            "id": 7,
+            "task": "Set up company email",
+            "completed": false
+        }
+    ]
+}

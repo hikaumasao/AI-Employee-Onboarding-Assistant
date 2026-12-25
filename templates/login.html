@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Employee Login</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #e8ecff, #f5eaff);
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 450px;
+            background: white;
+            padding: 42px;
+            border-radius: 20px;
+            box-shadow: 0 12px 40px rgba(65, 75, 160, 0.12);
+            text-align: center;
+        }
+
+        .logo {
+            width: 75px;
+            height: 75px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 20px;
+            background: #eef0ff;
+            font-size: 38px;
+        }
+
+        .brand {
+            color: #5865d8;
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        h1 {
+            color: #252b48;
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            color: #777d98;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            text-align: left;
+            margin-bottom: 9px;
+            color: #333b59;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #dfe2ef;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-size: 15px;
+            outline: none;
+            transition: border 0.2s;
+        }
+
+        input:focus {
+            border-color: #5865d8;
+            box-shadow: 0 0 0 3px rgba(88,101,216,0.1);
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(120deg, #5865d8, #818cf8);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+        }
+
+        .error {
+            background: #fff0f0;
+            color: #d93025;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 18px;
+            font-size: 14px;
+        }
+
+        .demo {
+            margin-top: 25px;
+            padding: 15px;
+            background: #f7f7ff;
+            border-radius: 10px;
+            font-size: 13px;
+            color: #777d98;
+            line-height: 1.8;
+        }
+
+        .demo strong {
+            color: #5865d8;
+        }
+
+        footer {
+            margin-top: 25px;
+            font-size: 12px;
+            color: #999;
+        }
+
+        @media (max-width: 480px) {
+            .login-card {
+                padding: 30px 22px;
+            }
+
+            h1 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-card">
+
+        <div class="logo">👩‍💻</div>
+
+        <div class="brand">TECHNOVA SOLUTIONS</div>
+
+        <h1>Welcome Back!</h1>
+
+        <p class="subtitle">
+            Your journey starts here.
+            Sign in to continue your employee onboarding.
+        </p>
+
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
+
+        <form action="/login" method="POST">
+
+            <label for="employee_id">Employee ID</label>
+
+            <input
+                type="text"
+                id="employee_id"
+                name="employee_id"
+                placeholder="Example: EMP001"
+                autocomplete="username"
+                required
+            >
+
+            <button type="submit">
+                Login to Dashboard →
+            </button>
+
+        </form>
+
+        <div class="demo">
+            <strong>Demo Employee Accounts</strong><br>
+            EMP001 | EMP002
+        </div>
+
+        <footer>
+            © 2026 TechNova Solutions
+            <br>
+            AI Employee Onboarding Assistant
+        </footer>
+
+    </div>
+
+</body>
+</html>

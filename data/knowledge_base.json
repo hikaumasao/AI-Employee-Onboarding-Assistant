@@ -1,0 +1,49 @@
+
+{
+    "company_info": {
+        "name": "TechNova Solutions",
+        "founded": "2020",
+        "headquarters": "Bangalore, India",
+        "mission": "Building innovative technology solutions"
+    },
+
+    "faq": [
+        {
+            "question": "What are the working hours?",
+            "keywords": ["working hours", "office hours", "timing"],
+            "answer": "Our standard working hours are 9 AM to 6 PM, Monday to Friday."
+        },
+        {
+            "question": "How do I apply for leave?",
+            "keywords": ["leave","apply for leave", "vacation", "time off", "leave request"],
+            "answer": "You can apply for leave through the HR portal after discussing it with your manager."
+        },
+        {
+            "question": "Where is the company office?",
+            "keywords": ["office", "company office", "office location", "address", "headquarters"],
+            "answer": "Our headquarters is located in Bangalore, India."
+        },
+        {
+            "question": "What is the dress code?",
+            "keywords": ["dress code", "clothing", "dress"],
+            "answer": "Our suggested dress code is business casual."
+        },
+        {
+            "question": "How do I get my employee ID?",
+            "keywords": ["employee id", "identity card", "id card"],
+            "answer": "Please contact the HR department to collect your employee ID."
+        },
+        {
+            "question": "What training is available?",
+            "keywords": ["training", "courses", "learning"],
+            "answer": "Available training includes company orientation, workplace policies, technical tools and project introduction."
+        }
+    ],
+
+    "policies": {
+        "attendance": "Employees should follow their assigned working schedule.",
+        "leave": "Leave requests should be submitted through the HR portal.",
+        "security": "Employees must protect company information and credentials.",
+        "conduct": "Employees are expected to maintain professional workplace conduct."
+    }
+}

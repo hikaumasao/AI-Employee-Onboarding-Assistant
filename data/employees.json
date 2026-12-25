@@ -1,0 +1,21 @@
+
+{
+    "employees": [
+        {
+            "employee_id": "EMP001",
+            "name": "Alex Johnson",
+            "department": "Artificial Intelligence",
+            "role": "AI Intern",
+            "joining_date": "2026-12-01",
+            "email": "alex@technova.demo"
+        },
+        {
+            "employee_id": "EMP002",
+            "name": "Sarah Williams",
+            "department": "Human Resources",
+            "role": "HR Intern",
+            "joining_date": "2026-12-01",
+            "email": "sarah@technova.demo"
+        }
+    ]
+}
