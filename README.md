@@ -122,3 +122,8 @@ This project demonstrates how automation, natural language processing and web te
 ---
 
 **Note:** This is an academic demonstration project. Employee information and company policies are fictional sample data.
+
+
+## Project Demo
+
+Watch the AI Employee Onboarding Assistant demo: https://youtu.be/HFS8dCzYZX8
