@@ -13,7 +13,7 @@
         {
             "id": 3,
             "task": "Submit bank details",
-            "completed": false
+            "completed": true
         },
         {
             "id": 4,
@@ -45,7 +45,7 @@
         {
             "id": 2,
             "task": "Submit educational certificates",
-            "completed": false
+            "completed": true
         },
         {
             "id": 3,
